@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tiny Riot — Review</title>
+  <style>
+    :root { color-scheme: light; --ink:#172033; --muted:#667085; --line:#d8dee9; --paper:#fff; --wash:#f4f7fb; --fact:#eef6ff; --analysis:#f4f0ff; --az:#fff4e8; --accent:#5b5bd6; --green:#087f5b; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:linear-gradient(145deg,#edf2f7,#f8f3ff 55%,#edf8f4); color:var(--ink); font:16px/1.72 system-ui,-apple-system,"Segoe UI","Noto Sans JP",sans-serif; }
+    main { width:min(1120px,calc(100% - 28px)); margin:28px auto 64px; }
+    header,.panel { background:rgba(255,255,255,.94); border:1px solid rgba(141,153,174,.34); border-radius:20px; box-shadow:0 16px 44px rgba(39,54,84,.08); }
+    header { padding:30px; }
+    h1 { margin:.15rem 0 .4rem; font-size:clamp(2rem,5vw,4.4rem); line-height:1.08; letter-spacing:-.045em; }
+    h2 { margin:0 0 1rem; font-size:1.35rem; }
+    h3 { margin:1.5rem 0 .5rem; font-size:1.04rem; }
+    p { margin:.45rem 0; }
+    a { color:#3f46b7; }
+    .eyebrow { color:var(--accent); font-weight:800; letter-spacing:.12em; text-transform:uppercase; font-size:.78rem; }
+    .byline,.muted { color:var(--muted); }
+    .grid { display:grid; grid-template-columns:repeat(12,1fr); gap:16px; margin-top:16px; }
+    .panel { padding:24px; grid-column:span 12; }
+    .span-7 { grid-column:span 7; } .span-5 { grid-column:span 5; } .span-6 { grid-column:span 6; }
+    .tag { display:inline-block; margin:4px 6px 0 0; padding:4px 10px; border-radius:999px; background:#eef0ff; color:#3c419d; font-size:.86rem; font-weight:650; }
+    .facts { background:var(--fact); border-left:5px solid #3182ce; }
+    .analysis { background:var(--analysis); border-left:5px solid #7656c5; }
+    .az { background:var(--az); border-left:5px solid #e07a1f; }
+    .notice { border-radius:12px; padding:12px 14px; background:#fff7db; border:1px solid #f0d888; }
+    pre { margin:0; padding:16px; white-space:pre-wrap; overflow-wrap:anywhere; background:#121827; color:#ecf2ff; border-radius:13px; font:13px/1.6 ui-monospace,SFMono-Regular,Consolas,monospace; }
+    .lyrics { columns:2 340px; column-gap:34px; }
+    .lyrics h3,.lyrics h4 { break-after:avoid; }
+    .lyrics p { break-inside:avoid; white-space:pre-line; }
+    details { border:1px solid var(--line); border-radius:12px; padding:10px 12px; background:var(--paper); }
+    summary { cursor:pointer; font-weight:750; }
+    table { width:100%; border-collapse:collapse; font-size:.92rem; }
+    th,td { text-align:left; vertical-align:top; padding:10px; border-bottom:1px solid var(--line); }
+    th { color:#485166; background:#f7f8fb; }
+    ul { padding-left:1.25rem; }
+    code { background:#eef0f5; padding:.12rem .35rem; border-radius:5px; }
+    .mermaid { background:white; border:1px solid var(--line); border-radius:14px; padding:14px; overflow:auto; }
+    .review { font-size:1.08rem; }
+    .review strong { color:#413f9f; }
+    footer { margin-top:18px; color:var(--muted); font-size:.86rem; text-align:center; }
+    @media(max-width:800px){ .span-7,.span-5,.span-6{grid-column:span 12} header,.panel{padding:19px} }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="eyebrow">Suno knowledge review · page text based</div>
+    <h1>Tiny Riot</h1>
+    <p class="byline">鳥栖沿線 · <a href="https://suno.com/song/a6e70bfe-fbaf-4388-b1f6-ae80b2db578f">Sunoで開く</a></p>
+    <p class="muted">このページは公開ページのテキスト（歌詞・Style・キャプション）だけから作ったレビュー下書きです。Azの感想欄は空欄です。</p>
+  </header>
+  <div class="grid">
+    <section class="panel facts span-12">
+      <div class="eyebrow">Source Facts</div>
+      <h2>公開ページで確認した情報</h2>
+      
+      <h3>Caption</h3>
+      <p>今回もHooksが本体です🙇是非ご覧ください😆</p>
+    </section>
+    <section class="panel analysis span-12">
+      <div class="eyebrow">AI Text Analysis</div>
+      <h2>核となる読み</h2>
+      <p>歌詞のないインストゥルメンタル。キャプションは「今回もHooksが本体です🙇是非ご覧ください😆」の一文だけで、曲そのものよりHooks（短尺動画）が主役であることを作者自身が明言している。「今回も」という言葉から、Hooksを本体とする作り方が鳥栖沿線の定番になっていることが分かる。Styleは「Big beat EDM meets slap funk instrumental, 152 BPM, maximum groove and bounce, snapping rubbery slap bass leading with popping funk riffs」で、ビッグビートEDMとスラップファンクの融合、152 BPMという速めのテンポ、跳ねるようなグルーヴ、そして弾けるようなスラップベースが主導する構成が意図されている。歌詞がないため、テキストから読み取れるのはStyleとキャプションの情報だけで、実際の音の実現度やHooksの映像内容は公開ページのテキストからは分からない。収集時点で再生数69、いいね5、コメント4と、公開から約10時間で同日の新曲の中では最も再生されている。</p>
+      <h3>テーマ</h3>
+      <ul><li>Hooksが本体のインストゥルメンタル</li>
+<li>ビッグビートEDMとスラップファンクの融合</li>
+<li>152 BPMのグルーヴと跳ねるスラップベース</li></ul>
+      <p><strong>核の候補:</strong> Hooksが本体: キャプションの一文。曲がHooksのための素材であることを作者が明言しており、楽曲の評価軸が音そのものより短尺動画としての見栄えにある。</p>
+    </section>
+    <section class="panel span-12">
+      <div class="eyebrow">Clean Lyrics</div>
+      <h2>日本語歌詞</h2>
+      <div class="lyrics">
+<p>（インストゥルメンタル — 歌詞なし）</p>
+      </div>
+    </section>
+    <section class="panel span-12">
+      <div class="eyebrow">Suno Prompt Knowledge</div>
+      <h2>Style原文</h2>
+      <p>Big beat EDM meets slap funk instrumental, 152 BPM, maximum groove and bounce, snapping rubbery slap bass leading with popping funk riffs</p>
+    </section>
+    <section class="panel az span-12">
+      <div class="eyebrow">Az Notes</div>
+      <h2>Az Listening Notes / Impression</h2>
+      <p class="muted">まだありません。聴いた感想はシート（Markdown）側に Az の言葉で記入します。</p>
+    </section>
+    <section class="panel span-12">
+      <div class="eyebrow">Review Hooks</div>
+      <h2>レビューで触れたい観点</h2>
+      <ul><li>「今回もHooksが本体です」というキャプションと、Hooksを主役にする作り方</li>
+<li>ビッグビートEDMとスラップファンクの融合というStyleの指定</li>
+<li>152 BPMと「maximum groove and bounce」という跳ねるグルーヴ</li>
+<li>跳ねるスラップベースが主導する構成</li>
+<li>2:58という短さとHooks素材としての使いやすさ</li></ul>
+    </section>
+  </div>
+</main>
+</body>
+</html>
