@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>三歩目で — Review</title>
+  <style>
+    :root { color-scheme: light; --ink:#172033; --muted:#667085; --line:#d8dee9; --paper:#fff; --wash:#f4f7fb; --fact:#eef6ff; --analysis:#f4f0ff; --az:#fff4e8; --accent:#5b5bd6; --green:#087f5b; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:linear-gradient(145deg,#edf2f7,#f8f3ff 55%,#edf8f4); color:var(--ink); font:16px/1.72 system-ui,-apple-system,"Segoe UI","Noto Sans JP",sans-serif; }
+    main { width:min(1120px,calc(100% - 28px)); margin:28px auto 64px; }
+    header,.panel { background:rgba(255,255,255,.94); border:1px solid rgba(141,153,174,.34); border-radius:20px; box-shadow:0 16px 44px rgba(39,54,84,.08); }
+    header { padding:30px; }
+    h1 { margin:.15rem 0 .4rem; font-size:clamp(2rem,5vw,4.4rem); line-height:1.08; letter-spacing:-.045em; }
+    h2 { margin:0 0 1rem; font-size:1.35rem; }
+    h3 { margin:1.5rem 0 .5rem; font-size:1.04rem; }
+    p { margin:.45rem 0; }
+    a { color:#3f46b7; }
+    .eyebrow { color:var(--accent); font-weight:800; letter-spacing:.12em; text-transform:uppercase; font-size:.78rem; }
+    .byline,.muted { color:var(--muted); }
+    .grid { display:grid; grid-template-columns:repeat(12,1fr); gap:16px; margin-top:16px; }
+    .panel { padding:24px; grid-column:span 12; }
+    .span-7 { grid-column:span 7; } .span-5 { grid-column:span 5; } .span-6 { grid-column:span 6; }
+    .tag { display:inline-block; margin:4px 6px 0 0; padding:4px 10px; border-radius:999px; background:#eef0ff; color:#3c419d; font-size:.86rem; font-weight:650; }
+    .facts { background:var(--fact); border-left:5px solid #3182ce; }
+    .analysis { background:var(--analysis); border-left:5px solid #7656c5; }
+    .az { background:var(--az); border-left:5px solid #e07a1f; }
+    .notice { border-radius:12px; padding:12px 14px; background:#fff7db; border:1px solid #f0d888; }
+    pre { margin:0; padding:16px; white-space:pre-wrap; overflow-wrap:anywhere; background:#121827; color:#ecf2ff; border-radius:13px; font:13px/1.6 ui-monospace,SFMono-Regular,Consolas,monospace; }
+    .lyrics { columns:2 340px; column-gap:34px; }
+    .lyrics h3,.lyrics h4 { break-after:avoid; }
+    .lyrics p { break-inside:avoid; white-space:pre-line; }
+    details { border:1px solid var(--line); border-radius:12px; padding:10px 12px; background:var(--paper); }
+    summary { cursor:pointer; font-weight:750; }
+    table { width:100%; border-collapse:collapse; font-size:.92rem; }
+    th,td { text-align:left; vertical-align:top; padding:10px; border-bottom:1px solid var(--line); }
+    th { color:#485166; background:#f7f8fb; }
+    ul { padding-left:1.25rem; }
+    code { background:#eef0f5; padding:.12rem .35rem; border-radius:5px; }
+    .mermaid { background:white; border:1px solid var(--line); border-radius:14px; padding:14px; overflow:auto; }
+    .review { font-size:1.08rem; }
+    .review strong { color:#413f9f; }
+    footer { margin-top:18px; color:var(--muted); font-size:.86rem; text-align:center; }
+    @media(max-width:800px){ .span-7,.span-5,.span-6{grid-column:span 12} header,.panel{padding:19px} }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="eyebrow">Suno knowledge review · page text based</div>
+    <h1>三歩目で</h1>
+    <p class="byline">Kamo（高知県） · <a href="https://suno.com/song/77eca5a6-ee34-4d6d-a8ca-1a967f5c9639">Sunoで開く</a></p>
+    <p class="muted">このページは公開ページのテキスト（歌詞・Style・キャプション）だけから作ったレビュー下書きです。Azの感想欄は空欄です。</p>
+  </header>
+  <div class="grid">
+    <section class="panel facts span-12">
+      <div class="eyebrow">Source Facts</div>
+      <h2>公開ページで確認した情報</h2>
+      
+      <h3>Caption</h3>
+      <p>仕事を終え、いつもの道を帰る夕暮れ。<br>機械の音はもう聞こえないのに、身体にはまだ仕事のリズムが残っている。<br>家の扉に触れたとき、指先もようやく一日を終える。<br>働く人々の何気ない日常と、身体に刻まれた記憶を描いた小さな物語。</p>
+    </section>
+    <section class="panel analysis span-12">
+      <div class="eyebrow">AI Text Analysis</div>
+      <h2>核となる読み</h2>
+      <p>仕事を終えて、いつもの道を帰る夕暮れの小さな物語。Verse 1では白い灯りに照らされた作業台で、手袋の中で指先だけが動き、同じ重さを受け取って隣へ渡し、また受け取る、という繰り返しの作業が描かれる。Verse 2ではビニールの音と計量器の数字、冷たいままの指の腹、同じ速さで流れる今日、少し先へ行く時計だけ、という工場の時間が描かれる。Pre-Chorusで帽子と手袋を外し、工場の扉が静かに閉まる。Chorusでは一歩、二歩、三歩目でポケットに触れた指先だけが、少し遅れてそこにあった、と歌われる。Verse 3では夕方の風が袖を通り抜け、機械の音はもう聞こえないのに、歩幅だけはあの速さのまま交差点を渡っていく。Bridgeでは店の明かりと家々の窓が何も変わらず並び、一歩、二歩、と数えられる。Last Chorusでは三歩目でドアノブに触れる指先だけが、少し遅れて帰ってきた、と結ばれる。キャプションによれば、機械の音はもう聞こえないのに身体にはまだ仕事のリズムが残っていて、家の扉に触れたとき、指先もようやく一日を終える、という曲。Styleは日本のインディー・フォーク・バラードで、68 BPM、柔らかい女性のブレス・ヴォーカル、ミニマルなピアノ、フィンガーピッキングのアコースティック・ギター、温かいアップライト・ベース、柔らかいストリングス、クロース・ヴォーカル、という指定になっている。</p>
+      <h3>テーマ</h3>
+      <ul><li>働く人々の何気ない日常</li>
+<li>身体に刻まれた仕事のリズム</li>
+<li>帰り道の夕暮れ</li>
+<li>指先だけが少し遅れて帰ってくること</li>
+<li>三歩目という小さな区切り</li></ul>
+      <p><strong>核の候補:</strong> 三歩目: タイトルの中心語。「一歩／二歩／三歩目で」という数え方で、Chorusではポケットに触れ、Last Chorusではドアノブに触れる、という二つの到達点が「三歩目」で結ばれる。</p>
+    </section>
+    <section class="panel span-12">
+      <div class="eyebrow">Clean Lyrics</div>
+      <h2>日本語歌詞</h2>
+      <div class="lyrics">
+<p>[Verse 1]<br>
+白い灯りが<br>
+作業台を照らす<br>
+手袋の中で<br>
+指先だけが動く<br>
+同じ重さを<br>
+受け取って<br>
+隣へ渡す<br>
+また受け取る</p>
+<p>[Verse 2]<br>
+ビニールの音<br>
+計量器の数字<br>
+冷たいままの<br>
+指の腹<br>
+同じ速さで<br>
+今日も流れる<br>
+時計だけが<br>
+少し先へ行く</p>
+<p>[Pre-Chorus]<br>
+帽子を外して<br>
+手袋を外す<br>
+工場の扉が<br>
+静かに閉まる</p>
+<p>[Chorus]<br>
+一歩<br>
+二歩<br>
+三歩目で<br>
+ポケットに触れた<br>
+指先だけが<br>
+少し遅れて<br>
+そこにあった</p>
+<p>[Verse 3]<br>
+夕方の風が<br>
+袖を通り抜ける<br>
+機械の音は<br>
+もう聞こえない<br>
+歩幅だけは<br>
+あの速さのまま<br>
+交差点を<br>
+渡っていく</p>
+<p>[Bridge]<br>
+店の明かり<br>
+家々の窓<br>
+何も変わらず<br>
+並んでいる<br>
+一歩<br>
+二歩</p>
+<p>[Last Chorus]<br>
+三歩目で<br>
+ドアノブに触れる<br>
+指先だけが<br>
+少し遅れて<br>
+帰ってきた</p>
+      </div>
+    </section>
+    <section class="panel span-12">
+      <div class="eyebrow">Suno Prompt Knowledge</div>
+      <h2>Style原文</h2>
+      <p>Japanese Indie Folk Ballad, Soft Female Breath Vocal, Manufacturing Worker, Quiet, Intimate, Reflective, Warm Everyday Life, Minimal Piano, Fingerpicked Acoustic Guitar, Warm Upright Bass, Soft Strings, Close Vocal, Cinematic, 68 BPM, Natural Reverb, No Big Drums, Deep Afterglow</p>
+    </section>
+    <section class="panel az span-12">
+      <div class="eyebrow">Az Notes</div>
+      <h2>Az Listening Notes / Impression</h2>
+      <p class="muted">まだありません。聴いた感想はシート（Markdown）側に Az の言葉で記入します。</p>
+    </section>
+    <section class="panel span-12">
+      <div class="eyebrow">Review Hooks</div>
+      <h2>レビューで触れたい観点</h2>
+      <ul><li>タイトル「三歩目で」と、「一歩／二歩／三歩目で」という数え方の構造</li>
+<li>「指先だけが／少し遅れて」という核のフレーズと、Chorusの「そこにあった」からLast Chorusの「帰ってきた」への変化</li>
+<li>「ポケットに触れた」と「ドアノブに触れる」という二つの「触れる」</li>
+<li>機械の音はもう聞こえないのに、歩幅だけはあの速さのまま、という身体に残る仕事のリズム</li>
+<li>「同じ重さ」「同じ速さ」という繰り返しの作業の描写</li>
+<li>「時計だけが／少し先へ行く」という時間のずれ</li>
+<li>Bridgeで「一歩／二歩」までで止まり、Last Chorusで「三歩目で」が戻る構造の操作</li>
+<li>Styleの「Manufacturing Worker」という主人公の職業の直接指定</li>
+<li>68 BPM・ミニマルなピアノとフィンガーピッキングのギターというStyleの指定</li>
+<li>キャプションの「働く人々の何気ない日常と、身体に刻まれた記憶を描いた小さな物語」</li></ul>
+    </section>
+  </div>
+</main>
+</body>
+</html>
