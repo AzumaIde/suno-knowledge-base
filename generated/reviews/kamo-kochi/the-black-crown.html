@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Black Crown — Review</title>
+  <style>
+    :root { color-scheme: light; --ink:#172033; --muted:#667085; --line:#d8dee9; --paper:#fff; --wash:#f4f7fb; --fact:#eef6ff; --analysis:#f4f0ff; --az:#fff4e8; --accent:#5b5bd6; --green:#087f5b; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:linear-gradient(145deg,#edf2f7,#f8f3ff 55%,#edf8f4); color:var(--ink); font:16px/1.72 system-ui,-apple-system,"Segoe UI","Noto Sans JP",sans-serif; }
+    main { width:min(1120px,calc(100% - 28px)); margin:28px auto 64px; }
+    header,.panel { background:rgba(255,255,255,.94); border:1px solid rgba(141,153,174,.34); border-radius:20px; box-shadow:0 16px 44px rgba(39,54,84,.08); }
+    header { padding:30px; }
+    h1 { margin:.15rem 0 .4rem; font-size:clamp(2rem,5vw,4.4rem); line-height:1.08; letter-spacing:-.045em; }
+    h2 { margin:0 0 1rem; font-size:1.35rem; }
+    h3 { margin:1.5rem 0 .5rem; font-size:1.04rem; }
+    p { margin:.45rem 0; }
+    a { color:#3f46b7; }
+    .eyebrow { color:var(--accent); font-weight:800; letter-spacing:.12em; text-transform:uppercase; font-size:.78rem; }
+    .byline,.muted { color:var(--muted); }
+    .grid { display:grid; grid-template-columns:repeat(12,1fr); gap:16px; margin-top:16px; }
+    .panel { padding:24px; grid-column:span 12; }
+    .span-7 { grid-column:span 7; } .span-5 { grid-column:span 5; } .span-6 { grid-column:span 6; }
+    .tag { display:inline-block; margin:4px 6px 0 0; padding:4px 10px; border-radius:999px; background:#eef0ff; color:#3c419d; font-size:.86rem; font-weight:650; }
+    .facts { background:var(--fact); border-left:5px solid #3182ce; }
+    .analysis { background:var(--analysis); border-left:5px solid #7656c5; }
+    .az { background:var(--az); border-left:5px solid #e07a1f; }
+    .notice { border-radius:12px; padding:12px 14px; background:#fff7db; border:1px solid #f0d888; }
+    pre { margin:0; padding:16px; white-space:pre-wrap; overflow-wrap:anywhere; background:#121827; color:#ecf2ff; border-radius:13px; font:13px/1.6 ui-monospace,SFMono-Regular,Consolas,monospace; }
+    .lyrics { columns:2 340px; column-gap:34px; }
+    .lyrics h3,.lyrics h4 { break-after:avoid; }
+    .lyrics p { break-inside:avoid; white-space:pre-line; }
+    details { border:1px solid var(--line); border-radius:12px; padding:10px 12px; background:var(--paper); }
+    summary { cursor:pointer; font-weight:750; }
+    table { width:100%; border-collapse:collapse; font-size:.92rem; }
+    th,td { text-align:left; vertical-align:top; padding:10px; border-bottom:1px solid var(--line); }
+    th { color:#485166; background:#f7f8fb; }
+    ul { padding-left:1.25rem; }
+    code { background:#eef0f5; padding:.12rem .35rem; border-radius:5px; }
+    .mermaid { background:white; border:1px solid var(--line); border-radius:14px; padding:14px; overflow:auto; }
+    .review { font-size:1.08rem; }
+    .review strong { color:#413f9f; }
+    footer { margin-top:18px; color:var(--muted); font-size:.86rem; text-align:center; }
+    @media(max-width:800px){ .span-7,.span-5,.span-6{grid-column:span 12} header,.panel{padding:19px} }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="eyebrow">Suno knowledge review · page text based</div>
+    <h1>The Black Crown</h1>
+    <p class="byline">Kamo（高知県） · <a href="https://suno.com/song/bc2b3ce9-5604-4ce6-9f93-0f70c78e0614">Sunoで開く</a></p>
+    <p class="muted">このページは公開ページのテキスト（歌詞・Style・キャプション）だけから作ったレビュー下書きです。Azの感想欄は空欄です。</p>
+  </header>
+  <div class="grid">
+    <section class="panel facts span-12">
+      <div class="eyebrow">Source Facts</div>
+      <h2>公開ページで確認した情報</h2>
+      <p><strong>公開日:</strong> 2026年12月18日 22:43</p>
+<p><strong>モデル:</strong> V6.1</p>
+<p><strong>長さ:</strong> 5:30</p>
+<p><strong>再生数:</strong> 40</p>
+<p><strong>いいね:</strong> 18</p>
+<p><strong>コメント:</strong> 10</p>
+      <h3>Caption</h3>
+      <p>古の王冠が目覚め、滅びた王国に影の軍勢が迫る。<br><br>最後の守護者は、失われた光を求めて立ち上がる。<br><br>やがて戦いの鐘は鳴り止み、静寂に包まれた廃墟に、新たな夜明けが訪れる。<br><br>言葉なき旋律で描く、闇と希望の交響詩。</p>
+    </section>
+    <section class="panel analysis span-12">
+      <div class="eyebrow">AI Text Analysis</div>
+      <h2>核となる読み</h2>
+      <p>キャプションは「言葉なき旋律で描く、闇と希望の交響詩」と明言する。歌詞欄は歌唱テキストではなく場面Directiveと母音の合唱（Ooooh / Aaaah）だけで構成され、物語はセクション名の連なりで語られる。核は中盤の[The Gate — Sudden Silence]——全楽器が止み、長い静寂のあとに遠い角笛が一本だけ鳴ってから最終決戦へ入る設計で、クライマックスの直前に「音の不在」を置く。結末も勝利の凱歌ではなく、単独チェロと女性ヴォカリーズによる廃墟の夜明けで、冒頭の鉄の鐘が一打だけ鳴って切れる。</p>
+      <h3>テーマ</h3>
+      <ul><li>滅びた王国と目覚める古の王冠</li>
+<li>影の軍勢の行進と最後の守護者</li>
+<li>戦いの直前の完全な静寂</li>
+<li>廃墟に訪れる夜明けという、勝利ではなく再生の結末</li></ul>
+      <p><strong>核の候補:</strong> [The Gate — Sudden Silence]——決戦の直前に全てを止め、角笛一本で再開する静寂の門</p>
+    </section>
+    <section class="panel span-12">
+      <div class="eyebrow">Clean Lyrics</div>
+      <h2>歌詞</h2>
+      <div class="lyrics">
+<p>（歌唱は言葉なき母音合唱のみ。歌詞欄は場面Directiveと母音で構成）</p>
+<p>[Instrumental Intro — Ancient Subterranean Drone, Distant Wind, Single Iron Bell]</p>
+<p>[Ancient Ritual — Low Male Choir, Wordless, Extremely Deep]<br>
+Ooooh...<br>
+Aaaah...<br>
+Ooooh...</p>
+<p>[Instrumental — Awakening of the Black Crown]</p>
+<p>[First Omen — Distant Female Choir]<br>
+Aaaah...<br>
+Eeeh...<br>
+Aaaah...</p>
+<p>[Instrumental — The Fallen Kingdom]</p>
+<p>[The March of Shadows — Instrumental]<br>
+Ooooooh...<br>
+Aaaaaah...</p>
+<p>[Instrumental — The Last Guardian]<br>
+Mmmmmm...<br>
+Aaaah...</p>
+<p>[The Gate — Sudden Silence]</p>
+<p>[Single Ancient War Horn — Distant, Solitary]</p>
+<p>[Final Battle — Monumental Symphonic Crescendo]<br>
+Aaaaaah!<br>
+Ooooooh!<br>
+Aaaaaah!</p>
+<p>[Climax — Sudden Orchestral Cut]</p>
+<p>[Aftermath — Dawn Over the Ruins]<br>
+Aaaah...<br>
+Mmmmmm...</p>
+<p>[Final Note — Solo Horn Fades into Silence]</p>
+<p>[End]</p>
+      </div>
+    </section>
+    <section class="panel span-12">
+      <div class="eyebrow">Suno Prompt Knowledge</div>
+      <h2>Style原文</h2>
+      <p>Original Epic Dark Fantasy Film Score, Ancient Mythic Symphonic Orchestration, Sacred Gothic Atmosphere, 66 BPM, D Minor, Slow 6/8, Vast Organic Orchestra, Monumental Low Male Choir, Ethereal Distant Female Choir, Wordless Ritual Chanting, No Lead Pop Vocals, No Musical Theatre, No Verse Chorus Pop Structure, Deep Contrabass Drones, Trembling Low Strings, Contrabassoon, Bass Trombone, Wagner Tubas, French Horns, Ancient War Horn, Dark Pipe Organ, Iron Bells, Timpani, Gran Cassa, Subtle Frame Drums, Dissonant Suspended Harmonies, Phrygian Modal Color, Ancient Three Note Leitmotif, Long Instrumental Passages, Slow Ominous Crescendo, Cathedral Acoustics, Terrifying Silence Before Climax, Solitary Horn Call, Cataclysmic Full Orchestra and Choir, Tragic Sacred Heroism, Final Fragile Female Vocalise, Deep Dynamic Range, Natural Cinematic Recording, No EDM, No Rock Guitars, No Synth Arpeggios, No Trailer Braams, No Modern Drum Kit</p>
+    </section>
+    <section class="panel az span-12">
+      <div class="eyebrow">Az Notes</div>
+      <h2>Az Listening Notes / Impression</h2>
+      <p class="muted">まだありません。聴いた感想はシート（Markdown）側に Az の言葉で記入します。</p>
+    </section>
+    <section class="panel span-12">
+      <div class="eyebrow">Review Hooks</div>
+      <h2>レビューで触れたい観点</h2>
+      <ul><li>門の静寂が実際にどれだけ長く、角笛一本の再開がどう聞こえるか。</li>
+<li>3音モチーフが覚醒と決戦で聴き分けられる形で現れるか。</li>
+<li>守護者の単独チェロが巨大な編成の中で「個人」として立っているか。</li>
+<li>結末が凱歌ではなく夜明けで閉じることが、キャプションの「闇と希望」とどう響き合うか。</li></ul>
+    </section>
+  </div>
+</main>
+</body>
+</html>
