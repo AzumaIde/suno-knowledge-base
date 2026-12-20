@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>風の栞 — Review</title>
+  <style>
+    :root { color-scheme: light; --ink:#172033; --muted:#667085; --line:#d8dee9; --paper:#fff; --wash:#f4f7fb; --fact:#eef6ff; --analysis:#f4f0ff; --az:#fff4e8; --accent:#5b5bd6; --green:#087f5b; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:linear-gradient(145deg,#edf2f7,#f8f3ff 55%,#edf8f4); color:var(--ink); font:16px/1.72 system-ui,-apple-system,"Segoe UI","Noto Sans JP",sans-serif; }
+    main { width:min(1120px,calc(100% - 28px)); margin:28px auto 64px; }
+    header,.panel { background:rgba(255,255,255,.94); border:1px solid rgba(141,153,174,.34); border-radius:20px; box-shadow:0 16px 44px rgba(39,54,84,.08); }
+    header { padding:30px; }
+    h1 { margin:.15rem 0 .4rem; font-size:clamp(2rem,5vw,4.4rem); line-height:1.08; letter-spacing:-.045em; }
+    h2 { margin:0 0 1rem; font-size:1.35rem; }
+    h3 { margin:1.5rem 0 .5rem; font-size:1.04rem; }
+    p { margin:.45rem 0; }
+    a { color:#3f46b7; }
+    .eyebrow { color:var(--accent); font-weight:800; letter-spacing:.12em; text-transform:uppercase; font-size:.78rem; }
+    .byline,.muted { color:var(--muted); }
+    .grid { display:grid; grid-template-columns:repeat(12,1fr); gap:16px; margin-top:16px; }
+    .panel { padding:24px; grid-column:span 12; }
+    .span-7 { grid-column:span 7; } .span-5 { grid-column:span 5; } .span-6 { grid-column:span 6; }
+    .tag { display:inline-block; margin:4px 6px 0 0; padding:4px 10px; border-radius:999px; background:#eef0ff; color:#3c419d; font-size:.86rem; font-weight:650; }
+    .facts { background:var(--fact); border-left:5px solid #3182ce; }
+    .analysis { background:var(--analysis); border-left:5px solid #7656c5; }
+    .az { background:var(--az); border-left:5px solid #e07a1f; }
+    .notice { border-radius:12px; padding:12px 14px; background:#fff7db; border:1px solid #f0d888; }
+    pre { margin:0; padding:16px; white-space:pre-wrap; overflow-wrap:anywhere; background:#121827; color:#ecf2ff; border-radius:13px; font:13px/1.6 ui-monospace,SFMono-Regular,Consolas,monospace; }
+    .lyrics { columns:2 340px; column-gap:34px; }
+    .lyrics h3,.lyrics h4 { break-after:avoid; }
+    .lyrics p { break-inside:avoid; white-space:pre-line; }
+    details { border:1px solid var(--line); border-radius:12px; padding:10px 12px; background:var(--paper); }
+    summary { cursor:pointer; font-weight:750; }
+    table { width:100%; border-collapse:collapse; font-size:.92rem; }
+    th,td { text-align:left; vertical-align:top; padding:10px; border-bottom:1px solid var(--line); }
+    th { color:#485166; background:#f7f8fb; }
+    ul { padding-left:1.25rem; }
+    code { background:#eef0f5; padding:.12rem .35rem; border-radius:5px; }
+    .mermaid { background:white; border:1px solid var(--line); border-radius:14px; padding:14px; overflow:auto; }
+    .review { font-size:1.08rem; }
+    .review strong { color:#413f9f; }
+    footer { margin-top:18px; color:var(--muted); font-size:.86rem; text-align:center; }
+    @media(max-width:800px){ .span-7,.span-5,.span-6{grid-column:span 12} header,.panel{padding:19px} }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="eyebrow">Suno knowledge review · page text based</div>
+    <h1>風の栞</h1>
+    <p class="byline">いろは · <a href="https://suno.com/song/cde594cf-4fdf-4776-b9f3-68f5f73445a5">Sunoで開く</a></p>
+    <p class="muted">このページは公開ページのテキスト（歌詞・Style・キャプション）だけから作ったレビュー下書きです。Azの感想欄は空欄です。</p>
+  </header>
+  <div class="grid">
+    <section class="panel facts span-12">
+      <div class="eyebrow">Source Facts</div>
+      <h2>公開ページで確認した情報</h2>
+      <p><strong>公開日:</strong> 2026年12月20日 12:01</p>
+<p><strong>モデル:</strong> V6.1</p>
+<p><strong>長さ:</strong> 3:42</p>
+<p><strong>再生数:</strong> 9</p>
+<p><strong>いいね:</strong> 1</p>
+<p><strong>コメント:</strong> 1</p>
+      <h3>Caption</h3>
+      <p>卒業式が迫るある日の帰り道…終わっちゃうんだなって思った瞬間を色褪せないように帰ってすぐに歌詞にしました</p>
+    </section>
+    <section class="panel analysis span-12">
+      <div class="eyebrow">AI Text Analysis</div>
+      <h2>核となる読み</h2>
+      <p>キャプション通り、卒業式そのものではなく「終わっちゃうんだなって思った瞬間」の帰り道を切り取った曲。影が離れてまた重なる冒頭、優しすぎる夕日にうつむく身体、わざと遠回りする足取りと、情景の具体性で切なさを運ぶ。核の候補は願い事の言い方——涙を消すのではなく「涙を下敷きにして」白いページを笑顔でめくれる強さがほしい、という一節と、風にしるしを付けて糸を結んでおけば戻れるかというタイトルの比喩。Styleは86 BPMのギター弾き語り単体を徹底固定し、装飾を削る方向の指定が並ぶ。</p>
+      <h3>テーマ</h3>
+      <ul><li>卒業式が迫る帰り道の切なさ</li>
+<li>重なっていた影と別れの予感</li>
+<li>風にしるしを付けて戻れる場所にすること</li>
+<li>涙を下敷きにして笑顔でページをめくる強さ</li></ul>
+    </section>
+    <section class="panel span-12">
+      <div class="eyebrow">Clean Lyrics</div>
+      <h2>歌詞</h2>
+      <div class="lyrics">
+<p>さっきまではしゃいでいたのが<br>なんだか嘘みたい<br>伸びた影が離れてまた重なった</p>
+<p>同じ道歩いてる気がしてたよ<br>重なってただけなのに<br>季節が染める七色の日々<br>いつの日か別れる時は来るのに</p>
+<p>切なさに触れた瞬間<br>弾ける想いは何色<br>遥か遠い夢の話<br>してたら笑えるかな</p>
+<p>微笑むような夕日の色が<br>あまりにも優しすぎて<br>顔上げたら泣きそうで<br>うつむいたまま歩いた</p>
+<p>いつまでも歩いていたくて<br>わざと遠回りした<br>おかしいね明日また<br>会えるのに</p>
+<p>一つだけ願い事叶うのなら<br>涙を下敷きにして<br>夢見るように白いページを<br>笑顔でめくれる強さを下さい</p>
+<p>この場所とこの瞬間に<br>この想いでしるしつけて<br>風の糸むすんでたら<br>いつでも戻れるかな？</p>
+<p>吹き抜ける風の匂いも<br>音も重さも冷たさも<br>いつまでも忘れない<br>そう願いながら顔上げた</p>
+<p>見送る背中が<br>いつもの角を曲がる<br>跳ねるように<br>追いかけたのは<br>たぶん怖かったから</p>
+<p>切なさに触れた瞬間<br>弾ける想いは何色？<br>今過ぎた一秒さえ<br>遠すぎて届かない</p>
+<p>吹き抜ける風の匂いも<br>音も重さも冷たさも<br>いつまでも忘れない<br>そう誓いながら手を振った</p>
+      </div>
+    </section>
+    <section class="panel span-12">
+      <div class="eyebrow">Suno Prompt Knowledge</div>
+      <h2>Style原文</h2>
+      <p>Lyrical Japanese acoustic ballad, 86 BPM, straight 4/4, A-flat major throughout, no key change. One close-miked female singer accompanying herself on one fingerpicked acoustic guitar. Intimate low-mid verses, youthful clarity, gentle breath, minimal vibrato. Keep the same Persona timbre and mic distance throughout. Warm, even eighth notes with ringing treble and subtle thumb-played bass movement. Maj7, add9, 6 and slash chords, tender IV-to-iv color. Let each chorus bloom from IVmaj7 with one graceful upward leap into a long, flowing high phrase. Connect vowels across the beat, easing from light head mix into clear falsetto. Widen the melody at a steady volume. No bounce, belting or heavy strumming. Two-bar intro at most. Near-silent bridge, one audible breath, then voice alone. Keep vocal pitch, warmth and guitar detail intact through the final ringing chord. Natural single-take sound, no overdubs, clicks or dropouts.</p>
+    </section>
+    <section class="panel az span-12">
+      <div class="eyebrow">Az Notes</div>
+      <h2>Az Listening Notes / Impression</h2>
+      <p class="muted">まだありません。聴いた感想はシート（Markdown）側に Az の言葉で記入します。</p>
+    </section>
+    <section class="panel span-12">
+      <div class="eyebrow">Review Hooks</div>
+      <h2>レビューで触れたい観点</h2>
+      <ul><li>ギター一本と声だけで3:42がどう保たれるか。Style指定の「単一テイク感」が出ているか。</li>
+<li>「涙を下敷きにして」の一節がどう歌われているか。</li>
+<li>二度の「吹き抜ける風の匂いも」の結びの違い（願い→誓い）が聴き分けられるか。</li>
+<li>卒業ソングとして、別れの場面ではなく「前日の帰り道」を切り取った視点の効き方。</li></ul>
+    </section>
+  </div>
+</main>
+</body>
+</html>
