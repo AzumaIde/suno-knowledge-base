@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>私の中の会議室 — Review</title>
+  <style>
+    :root { color-scheme: light; --ink:#172033; --muted:#667085; --line:#d8dee9; --paper:#fff; --wash:#f4f7fb; --fact:#eef6ff; --analysis:#f4f0ff; --az:#fff4e8; --accent:#5b5bd6; --green:#087f5b; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:linear-gradient(145deg,#edf2f7,#f8f3ff 55%,#edf8f4); color:var(--ink); font:16px/1.72 system-ui,-apple-system,"Segoe UI","Noto Sans JP",sans-serif; }
+    main { width:min(1120px,calc(100% - 28px)); margin:28px auto 64px; }
+    header,.panel { background:rgba(255,255,255,.94); border:1px solid rgba(141,153,174,.34); border-radius:20px; box-shadow:0 16px 44px rgba(39,54,84,.08); }
+    header { padding:30px; }
+    h1 { margin:.15rem 0 .4rem; font-size:clamp(2rem,5vw,4.4rem); line-height:1.08; letter-spacing:-.045em; }
+    h2 { margin:0 0 1rem; font-size:1.35rem; }
+    h3 { margin:1.5rem 0 .5rem; font-size:1.04rem; }
+    p { margin:.45rem 0; }
+    a { color:#3f46b7; }
+    .eyebrow { color:var(--accent); font-weight:800; letter-spacing:.12em; text-transform:uppercase; font-size:.78rem; }
+    .byline,.muted { color:var(--muted); }
+    .grid { display:grid; grid-template-columns:repeat(12,1fr); gap:16px; margin-top:16px; }
+    .panel { padding:24px; grid-column:span 12; }
+    .span-7 { grid-column:span 7; } .span-5 { grid-column:span 5; } .span-6 { grid-column:span 6; }
+    .tag { display:inline-block; margin:4px 6px 0 0; padding:4px 10px; border-radius:999px; background:#eef0ff; color:#3c419d; font-size:.86rem; font-weight:650; }
+    .facts { background:var(--fact); border-left:5px solid #3182ce; }
+    .analysis { background:var(--analysis); border-left:5px solid #7656c5; }
+    .az { background:var(--az); border-left:5px solid #e07a1f; }
+    .notice { border-radius:12px; padding:12px 14px; background:#fff7db; border:1px solid #f0d888; }
+    pre { margin:0; padding:16px; white-space:pre-wrap; overflow-wrap:anywhere; background:#121827; color:#ecf2ff; border-radius:13px; font:13px/1.6 ui-monospace,SFMono-Regular,Consolas,monospace; }
+    .lyrics { columns:2 340px; column-gap:34px; }
+    .lyrics h3,.lyrics h4 { break-after:avoid; }
+    .lyrics p { break-inside:avoid; white-space:pre-line; }
+    details { border:1px solid var(--line); border-radius:12px; padding:10px 12px; background:var(--paper); }
+    summary { cursor:pointer; font-weight:750; }
+    table { width:100%; border-collapse:collapse; font-size:.92rem; }
+    th,td { text-align:left; vertical-align:top; padding:10px; border-bottom:1px solid var(--line); }
+    th { color:#485166; background:#f7f8fb; }
+    ul { padding-left:1.25rem; }
+    code { background:#eef0f5; padding:.12rem .35rem; border-radius:5px; }
+    .mermaid { background:white; border:1px solid var(--line); border-radius:14px; padding:14px; overflow:auto; }
+    .review { font-size:1.08rem; }
+    .review strong { color:#413f9f; }
+    footer { margin-top:18px; color:var(--muted); font-size:.86rem; text-align:center; }
+    @media(max-width:800px){ .span-7,.span-5,.span-6{grid-column:span 12} header,.panel{padding:19px} }
+    </style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="eyebrow">Suno knowledge review · page text based</div>
+    <h1>私の中の会議室</h1>
+    <p class="byline">Kamo（高知県） · <a href="https://suno.com/song/b3aac343-d393-47d4-80e8-d8caf8a2994c">Sunoで開く</a></p>
+    <p class="muted">このページは公開ページのテキスト（歌詞・Style・キャプション）だけから作ったレビュー下書きです。Azの感想欄は空欄です。</p>
+  </header>
+  <div class="grid">
+    <section class="panel facts span-12">
+      <div class="eyebrow">Source Facts</div>
+      <h2>公開ページで確認した情報</h2>
+      <p><strong>公開日:</strong> 2026年12月29日 7:53</p>
+<p><strong>モデル:</strong> V6.1</p>
+<p><strong>長さ:</strong> 4:52</p>
+<p><strong>再生数:</strong> 45</p>
+<p><strong>いいね:</strong> 15</p>
+<p><strong>コメント:</strong> 7 Comments</p>
+      <h3>Caption</h3>
+      <p>恋を夢見る私。<br>
+現実を考える私。<br>
+何でも研究したくなる私。<br>
+<br>
+たった一通のメッセージから、今日も心の中で会議が始まる。<br>
+<br>
+どれも私で、どれも大切な私。<br>
+<br>
+答えの出ない人生も、音楽にしてみたら少し面白くなるかもしれない。<br>
+<br>
+澪（MIO）の物語、ここから始まります。</p>
+    </section>
+    <section class="panel analysis span-12">
+      <div class="eyebrow">AI Text Analysis</div>
+      <h2>核となる読み</h2>
+      <p>「今度　二人で出かけない？」という一通のメッセージから、心の中で会議が始まる歌。Introは「出席者は……私と、私と、私と、私」という会議の開会宣言で、Verse 1では嬉しくなって笑う私、冷静になれと叫ぶ私、まだ返事もしていないのに三年後まで考える私が並ぶ。Pre-Chorusは「期待するのも怖いけど／期待しないのも寂しいね」と傷つかない方法ばかり探していたら何も始まらない、という自覚。Chorusは「私の中の会議室／今日も意見がまとまらない」と題名句を置き、恋したい私・考えたい私・静かに暮らしたい私のどれも本当だから誰かを追い出せない、結論が出なくてもとりあえずお茶にしよう、と着地する。Verse 2は子供の頃に見た、疲れた顔で台所で鼻歌を歌う母の記憶へ遡り、言葉にできない一日を音楽に預けていたのかもしれない、と現在の自分の音楽へつなげる。Rapでは夢見る私・慎重な私・考える私・お腹のすいた私が次々に発言し「……休憩にしましょう」で閉じる。Chorus 2は泣きたい私・笑いたい私・答えを探している私を置いていけない窮屈さと、それでも賑やかな人生は案外悪くない、という受け止め。Bridgeは過去・現在・明日の私、選べなかった道、同じ言葉でも見える景色が違うこと、あなたと私それぞれの物語を音楽にしてみたい、という広がり。Final Chorusで「今日は結論が出ましたよ」と、全員一緒にまだ知らない明日へ連れていく結論が出て、Post-Chorusは「恋も人生も研究中」と宣言する。Outroでメッセージの返事をまだしていないことに気づき「臨時会議を始めます！」と開き直した直後、囁きで「……もう、行けばいいじゃない」と自分を送り出す。キャプションは澪（MIO）の物語の始まりと明記する。</p>
+      <h3>テーマ</h3>
+      <ul><li>一通のメッセージで始まる心の中の会議</li><li>恋したい私・考えたい私・静かに暮らしたい私のどれもが本当の私</li><li>答えの出ない人生を音楽にして研究する姿勢</li><li>結論が出なくても全員一緒に明日へ連れていく選択</li></ul>
+    </section>
+    <section class="panel span-12">
+      <div class="eyebrow">Clean Lyrics</div>
+      <h2>歌詞</h2>
+      <div class="lyrics"><p>[Intro]<br>
+<br>
+[Female]<br>
+<br>
+えー、それでは<br>
+本日の会議を始めます<br>
+<br>
+出席者は……<br>
+<br>
+私と、私と、私と、私<br>
+<br>
+全員そろってますね？<br>
+<br>
+[Instrumental Groove]<br>
+<br>
+[Verse 1]<br>
+<br>
+仕事帰りの交差点<br>
+あなたから届いたメッセージ<br>
+<br>
+「今度　二人で出かけない？」<br>
+<br>
+たったそれだけの言葉なのに<br>
+私の中が騒がしい<br>
+<br>
+嬉しくなって笑う私<br>
+冷静になれと叫ぶ私<br>
+<br>
+まだ返事もしていないのに<br>
+三年後まで考える私<br>
+<br>
+[Spoken]<br>
+<br>
+ちょっと待って<br>
+まだお茶にも行ってませんよ？<br>
+<br>
+[Pre-Chorus]<br>
+<br>
+期待するのも怖いけど<br>
+期待しないのも寂しいね<br>
+<br>
+傷つかない方法ばかり<br>
+探していたら<br>
+<br>
+何にも始まらないじゃない<br>
+<br>
+[Chorus]<br>
+<br>
+私の中の会議室<br>
+今日も意見がまとまらない<br>
+<br>
+恋したい私<br>
+考えたい私<br>
+静かに暮らしたい私<br>
+<br>
+どれも本当の私だから<br>
+誰かを追い出せないのよ<br>
+<br>
+結論なんて出なくても<br>
+とりあえずお茶にしましょうか<br>
+<br>
+[Instrumental]<br>
+<br>
+[Verse 2]<br>
+<br>
+小さな頃は不思議だった<br>
+<br>
+どうして大人は<br>
+泣きたい時にも笑うの？<br>
+<br>
+母は台所で歌っていた<br>
+疲れた顔で鼻歌を<br>
+<br>
+あの頃は分からなかった<br>
+歌う理由も　黙る理由も<br>
+<br>
+今なら少し分かる気がする<br>
+<br>
+言葉にできない一日を<br>
+音楽に預けていたのかな<br>
+<br>
+[Rap]<br>
+<br>
+夢見る私が手を挙げる<br>
+<br>
+「素敵な恋をしてみたい！」<br>
+<br>
+慎重な私が立ち上がる<br>
+<br>
+「過去の事例を確認します！」<br>
+<br>
+考える私が割り込んで<br>
+<br>
+「そもそも愛とは何でしょう？」<br>
+<br>
+お腹のすいた私が叫ぶ<br>
+<br>
+「その前に夕飯どうするの！？」<br>
+<br>
+[Spoken]<br>
+<br>
+……休憩にしましょう。<br>
+<br>
+[Chorus 2]<br>
+<br>
+私の中の会議室<br>
+今日も議題が増えていく<br>
+<br>
+泣きたい私<br>
+笑いたい私<br>
+答えを探している私<br>
+<br>
+どれも置いていけないから<br>
+少し窮屈な心だけど<br>
+<br>
+こんなに賑やかな人生も<br>
+案外悪くないのかもね<br>
+<br>
+[Bridge]<br>
+<br>
+昔の私は<br>
+今の私を知らなかった<br>
+<br>
+今の私は<br>
+明日の私を知らない<br>
+<br>
+あの日　選べなかった道に<br>
+今も花が咲いているのかな<br>
+<br>
+誰かの歌を聴くたびに<br>
+忘れていた景色が浮かぶ<br>
+<br>
+同じ言葉を聴いていても<br>
+見える景色は違うんだね<br>
+<br>
+あなたにはあなたの物語<br>
+私には私の物語<br>
+<br>
+交わるところも<br>
+交わらないところも<br>
+<br>
+音楽にしてみたいな<br>
+<br>
+[Instrumental]<br>
+<br>
+[Final Chorus]<br>
+<br>
+私の中の会議室<br>
+今日は結論が出ましたよ<br>
+<br>
+夢見る私も<br>
+迷ってる私も<br>
+考えすぎてしまう私も<br>
+<br>
+全員一緒に連れていこう<br>
+まだ知らない明日へと<br>
+<br>
+正しい答えがなくたって<br>
+面白いことは見つかるかも<br>
+<br>
+[Post-Chorus]<br>
+<br>
+恋も人生も研究中<br>
+<br>
+愛も幸せも研究中<br>
+<br>
+笑いながら　迷いながら<br>
+私という人を研究中！<br>
+<br>
+[Outro]<br>
+<br>
+[Female]<br>
+<br>
+あっ……<br>
+<br>
+メッセージの返事<br>
+まだしてなかった！<br>
+<br>
+[Pause]<br>
+<br>
+えー、それでは<br>
+臨時会議を始めます！<br>
+<br>
+[Whisper]<br>
+<br>
+……もう、行けばいいじゃない。</p></div>
+    </section>
+    <section class="panel analysis span-12">
+      <div class="eyebrow">Structure</div>
+      <h2>構造</h2>
+      <p>4:52、V6.1。会議の開会宣言（Intro）からVerse 1、Pre-Chorus、Chorus、母の記憶（Verse 2）、内面の掛け合いRap、Chorus 2、ピアノとチェロのBridge、Final Chorus、Post-Chorus、返事を忘れていたことに気づくOutroという構成。Styleは108 BPMのJapanese Neo-Soul／Funky Contemporary R&amp;B／Cinematic Pop／Playful Hip-Hopで、同じ女性ボーカルがトーンを変えて内面の対話ラップまで演じること、Rhodes・うねるベース・ブラス・チェロのブリッジ、笑い声や語り口の合いの手まで指定される。</p>
+      <pre>flowchart LR
+    I[Intro&lt;br/&gt;会議の開会] --&gt; V1[Verse 1&lt;br/&gt;一通のメッセージ] --&gt; P[Pre-Chorus&lt;br/&gt;期待と怖さ] --&gt; C1[Chorus&lt;br/&gt;意見がまとまらない] --&gt; V2[Verse 2&lt;br/&gt;母の鼻歌] --&gt; R[Rap&lt;br/&gt;複数の私の発言] --&gt; C2[Chorus 2&lt;br/&gt;議題が増えていく] --&gt; B[Bridge&lt;br/&gt;それぞれの物語] --&gt; F[Final Chorus&lt;br/&gt;全員一緒に明日へ] --&gt; PC[Post-Chorus&lt;br/&gt;研究中] --&gt; O[Outro&lt;br/&gt;臨時会議と囁き]</pre>
+    </section>
+    <section class="panel span-12">
+      <div class="eyebrow">Review Hooks</div>
+      <h2>レビューの観点</h2>
+      <ul><li>同じ一人の声による複数の私の演じ分けと内面対話ラップが、108 BPMのNeo-Soulの上でどう聞こえるか。</li><li>会議の笑いと、母の鼻歌やBridgeの静かな内省との温度差がどうつながるか。</li><li>「とりあえずお茶にしましょうか」という小さな結論が、Final Chorusの「全員一緒に連れていこう」へどう育つか。</li><li>澪（MIO）の物語の入口として、キャプションの三人の私が歌詞のどこに対応するか。</li></ul>
+    </section>
+    <section class="panel az span-12">
+      <div class="eyebrow">Az</div>
+      <h2>Az Listening Notes / Az Impression</h2>
+      <p>未提供（Az本人の言葉だけが入る場所）</p>
+    </section>
+  </div>
+  <footer>Page text based · 音源の取得・自動音響解析は行っていない</footer>
+</main>
+</body>
+</html>
